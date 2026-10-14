@@ -137,4 +137,4 @@ Confirm the selected PIF has the required size and matches the system. Check tha
 
 For a missing save, check the active save folder, image name, content fingerprint and Controller Pak capacity. Look for a permissions or save-size error before renaming files. If reporting a problem, include the commit or CI run, platform, command line without private paths, and relevant error text. Do not attach copyrighted game or firmware images.
 
-Repository copy: [docs/user-guide.md](https://github.com/cupidthecat/cupid-n64/blob/0140217793976886f2fa1125b4a9fb790a366926/docs/user-guide.md).
+Repository copy: [docs/user-guide.md](https://github.com/cupidthecat/cupid-n64/blob/0caa0723bd78ae2d059eb342980bcf84ca50daa6/docs/user-guide.md).
