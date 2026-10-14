@@ -7,4 +7,4 @@ Use your own legally obtained game and firmware images. The guides describe the 
 - [Building and testing](Building-and-testing): CMake options, full builds, tests, formatting, sanitizers and the source map.
 - [Playback synchronization](Playback-synchronization): audio and video synchronization, latency and fast-forward behavior.
 
-The [README](https://github.com/cupidthecat/cupid-n64/blob/44d05a64c96e018278f576321c900f6bd51119fa/README.md) is the short setup guide. Repository copies of these pages live in `docs/`; update them when changing desktop behavior or build instructions.
+The [README](https://github.com/cupidthecat/cupid-n64/blob/0140217793976886f2fa1125b4a9fb790a366926/README.md) is the short setup guide. Repository copies of these pages live in `docs/`; update them when changing desktop behavior or build instructions.

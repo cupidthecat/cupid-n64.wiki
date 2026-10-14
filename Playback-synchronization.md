@@ -12,4 +12,4 @@ Fast-forward temporarily disables both waits and restores the selected synchroni
 
 Existing synchronization selections remain readable. New settings store the audio and video switches separately.
 
-Repository copy: [docs/playback-synchronization.md](https://github.com/cupidthecat/cupid-n64/blob/44d05a64c96e018278f576321c900f6bd51119fa/docs/playback-synchronization.md).
+Repository copy: [docs/playback-synchronization.md](https://github.com/cupidthecat/cupid-n64/blob/0140217793976886f2fa1125b4a9fb790a366926/docs/playback-synchronization.md).

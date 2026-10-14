@@ -36,6 +36,8 @@ cmake --build build --config Release --target cupid_desktop --parallel 2 -- /p:C
 
 The executable is `build\Release\cupid-n64.exe`. With Visual Studio's multi-configuration generator, select Release with `--config Release` when building and `-C Release` when testing.
 
+To run a Windows build on a machine without Visual Studio, install Microsoft's [current x64 Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist). The executable uses the MSVC runtime DLLs, including `MSVCP140.dll` and `VCRUNTIME140.dll`. Hardware rendering also requires a working Vulkan driver.
+
 ### Clang on Windows
 
 Install Visual Studio's **C++ Clang tools for Windows** component, including its MSBuild integration. A standalone `clang-cl` on PATH does not install the `ClangCL` Visual Studio toolset.
@@ -95,7 +97,7 @@ Keep the game in a writable folder if you want the default save location beside 
 
 ## Command-line details
 
-The [README option table](https://github.com/cupidthecat/cupid-n64/blob/44d05a64c96e018278f576321c900f6bd51119fa/README.md#launch-with-your-own-files) lists every switch accepted by the current frontends. Windows replay and trace switches are not accepted by Linux; Linux `--settings` and `--software` switches are not accepted by Windows.
+The [README option table](https://github.com/cupidthecat/cupid-n64/blob/0140217793976886f2fa1125b4a9fb790a366926/README.md#launch-with-your-own-files) lists every switch accepted by the current frontends. Windows replay and trace switches are not accepted by Linux; Linux `--settings` and `--software` switches are not accepted by Windows.
 
 For a cartridge on Windows:
 
@@ -132,4 +134,4 @@ Choose a successful run of the [build workflow](https://github.com/cupidthecat/c
 
 These are build artifacts, not bundled game packages. For full build and test commands, continue with [Building and testing](Building-and-testing).
 
-Repository copy: [docs/building.md](https://github.com/cupidthecat/cupid-n64/blob/44d05a64c96e018278f576321c900f6bd51119fa/docs/building.md).
+Repository copy: [docs/building.md](https://github.com/cupidthecat/cupid-n64/blob/0140217793976886f2fa1125b4a9fb790a366926/docs/building.md).

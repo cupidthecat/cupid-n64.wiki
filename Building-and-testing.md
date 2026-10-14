@@ -145,4 +145,4 @@ Check the results for the exact PR head commit. A green older run does not cover
 
 Keep the README option table aligned with both `main.cpp` parsers, build commands aligned with CMake and CI, and user-facing menu names aligned with the current window. Review desktop guide instructions against a running frontend when changing them. The wiki's desktop and contributor pages are published copies of `docs/user-guide.md` and this page; update the repository copies before publishing their wiki equivalents.
 
-Repository copy: [docs/contributing.md](https://github.com/cupidthecat/cupid-n64/blob/44d05a64c96e018278f576321c900f6bd51119fa/docs/contributing.md).
+Repository copy: [docs/contributing.md](https://github.com/cupidthecat/cupid-n64/blob/0140217793976886f2fa1125b4a9fb790a366926/docs/contributing.md).
